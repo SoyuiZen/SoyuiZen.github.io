@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+  <defs>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1250" fill="#d9ff4b"/>
+  <circle cx="140" cy="140" r="170" fill="#ffb3cf"/>
+  <circle cx="880" cy="1120" r="180" fill="#ff8a4c"/>
+  <path d="M820 110l18 46 46 18-46 18-18 46-18-46-46-18 46-18z" fill="#fcf9f1" stroke="#15130f" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M120 560l14 36 36 14-36 14-14 36-14-36-36-14 36-14z" fill="#3c5bff" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+  <!-- 胶片带 -->
+  <g transform="rotate(-6 500 640)">
+    <rect x="210" y="110" width="580" height="1050" rx="28" fill="#15130f"/>
+    <!-- 齿孔 -->
+    <g fill="#d9ff4b">
+      <rect x="234" y="140" width="20" height="26" rx="4"/><rect x="746" y="140" width="20" height="26" rx="4"/>
+      <rect x="234" y="230" width="20" height="26" rx="4"/><rect x="746" y="230" width="20" height="26" rx="4"/>
+      <rect x="234" y="320" width="20" height="26" rx="4"/><rect x="746" y="320" width="20" height="26" rx="4"/>
+      <rect x="234" y="410" width="20" height="26" rx="4"/><rect x="746" y="410" width="20" height="26" rx="4"/>
+      <rect x="234" y="500" width="20" height="26" rx="4"/><rect x="746" y="500" width="20" height="26" rx="4"/>
+      <rect x="234" y="590" width="20" height="26" rx="4"/><rect x="746" y="590" width="20" height="26" rx="4"/>
+      <rect x="234" y="680" width="20" height="26" rx="4"/><rect x="746" y="680" width="20" height="26" rx="4"/>
+      <rect x="234" y="770" width="20" height="26" rx="4"/><rect x="746" y="770" width="20" height="26" rx="4"/>
+      <rect x="234" y="860" width="20" height="26" rx="4"/><rect x="746" y="860" width="20" height="26" rx="4"/>
+      <rect x="234" y="950" width="20" height="26" rx="4"/><rect x="746" y="950" width="20" height="26" rx="4"/>
+      <rect x="234" y="1040" width="20" height="26" rx="4"/><rect x="746" y="1040" width="20" height="26" rx="4"/>
+    </g>
+    <!-- 帧 1 -->
+    <rect x="292" y="150" width="416" height="190" rx="8" fill="#fcf9f1"/>
+    <g stroke="#15130f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="452" cy="204" r="24" fill="#15130f" stroke="none"/>
+      <path d="M468 228l46 40M500 250l52-26M490 256l-42 16M514 268l40 54M512 268l-54 46"/>
+      <path d="M360 214h52M352 238h40M366 262h44"/>
+    </g>
+    <text x="308" y="178" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#776e5f">01</text>
+    <!-- 帧 2 -->
+    <rect x="292" y="370" width="416" height="190" rx="8" fill="#ffb3cf"/>
+    <g stroke="#15130f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="490" cy="420" r="24" fill="#15130f" stroke="none"/>
+      <path d="M486 446l-14 52M472 498l56 38M478 464l62 12M474 470l-60-4M528 536l24 64M462 500l-56 52"/>
+      <path d="M620 420h48M624 444h38M618 468h46"/>
+    </g>
+    <text x="308" y="398" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#776e5f">02</text>
+    <!-- 帧 3 -->
+    <rect x="292" y="590" width="416" height="190" rx="8" fill="#3c5bff"/>
+    <g stroke="#f3eee2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="452" cy="650" r="24" fill="#f3eee2" stroke="none"/>
+      <path d="M460 676l30 44M490 720l58 28M474 690l60-14M480 700l-58 26M548 748l20 62M490 720l-10 84"/>
+      <path d="M360 654h52M352 678h40M364 702h44"/>
+    </g>
+    <text x="308" y="618" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#fcf9f1">03</text>
+    <!-- 帧 4 -->
+    <rect x="292" y="810" width="416" height="190" rx="8" fill="#ffd44d"/>
+    <g stroke="#15130f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="500" cy="862" r="24" fill="#15130f" stroke="none"/>
+      <path d="M496 888l-18 50M478 938l54 44M482 906l58 4M490 914l-62 16M532 982l34 62M478 938l-50 64"/>
+      <path d="M620 864h48M624 888h38M618 912h46"/>
+    </g>
+    <text x="308" y="838" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#776e5f">04</text>
+    <!-- 底部条码 -->
+    <rect x="292" y="1040" width="290" height="34" rx="6" fill="#fcf9f1"/>
+    <g fill="#15130f"><rect x="306" y="1048" width="6" height="18"/><rect x="318" y="1048" width="3" height="18"/><rect x="328" y="1048" width="8" height="18"/><rect x="344" y="1048" width="4" height="18"/><rect x="356" y="1048" width="10" height="18"/><rect x="374" y="1048" width="4" height="18"/><rect x="386" y="1048" width="6" height="18"/><rect x="400" y="1048" width="3" height="18"/><rect x="412" y="1048" width="8" height="18"/><rect x="428" y="1048" width="4" height="18"/><rect x="440" y="1048" width="10" height="18"/><rect x="458" y="1048" width="4" height="18"/><rect x="470" y="1048" width="6" height="18"/><rect x="484" y="1048" width="3" height="18"/><rect x="494" y="1048" width="8" height="18"/><rect x="510" y="1048" width="4" height="18"/></g>
+  </g>
+  <text x="80" y="1190" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="46" fill="#15130f" letter-spacing="-1">FRAME BY FRAME</text>
+  <text x="82" y="1226" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#15130f" letter-spacing="2">KEEP RUNNING / 一格一格地跑</text>
+  <rect width="1000" height="1250" filter="url(#grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

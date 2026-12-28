@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520">
+  <defs>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="520" fill="#d9ff4b"/>
+  <circle cx="1380" cy="90" r="210" fill="#3c5bff"/>
+  <circle cx="130" cy="470" r="180" fill="#ff5a2b"/>
+  <path d="M0 430c220-70 420-60 640 10s440 70 960-30v110H0z" fill="#ffb3cf" stroke="#15130f" stroke-width="10"/>
+  <!-- 拍立得肖像 -->
+  <g transform="rotate(-4 420 260)">
+    <rect x="270" y="60" width="320" height="400" rx="16" fill="#fcf9f1" stroke="#15130f" stroke-width="12"/>
+    <rect x="294" y="84" width="272" height="280" rx="8" fill="#ffd44d" stroke="#15130f" stroke-width="9"/>
+    <circle cx="430" cy="222" r="88" fill="#fbe3c9" stroke="#15130f" stroke-width="10"/>
+    <path d="M336 216c0-66 44-110 94-110s94 44 94 110c-26-24-52-30-70-16-26 18-64 18-96 8l-4 30-18-22z" fill="#ff5a2b" stroke="#15130f" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="398" cy="226" r="9" fill="#15130f"/>
+    <circle cx="462" cy="226" r="9" fill="#15130f"/>
+    <path d="M414 256c10 12 28 12 38 0" fill="none" stroke="#15130f" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="372" cy="252" rx="18" ry="9" fill="#ff9db5" opacity="0.8"/>
+    <ellipse cx="488" cy="252" rx="18" ry="9" fill="#ff9db5" opacity="0.8"/>
+    <path d="M376 364c0-42 24-70 54-70s54 28 54 70z" fill="#3c5bff" stroke="#15130f" stroke-width="10"/>
+    <path d="M336 386h188" stroke="#15130f" stroke-width="8" stroke-linecap="round" opacity="0.25"/>
+    <rect x="356" y="52" width="150" height="34" fill="#ffd44d" opacity="0.9" transform="rotate(2 431 69)"/>
+  </g>
+  <!-- 大字 -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="900" fill="#15130f">
+    <text x="760" y="270" font-size="150" letter-spacing="-6">HELLO!</text>
+    <text x="790" y="350" font-size="44" letter-spacing="8">NICE TO MEET YOU</text>
+  </g>
+  <path d="M790 384c120-26 250-20 380 18" fill="none" stroke="#15130f" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 22"/>
+  <!-- 装饰 -->
+  <path d="M1470 350l18 48 48 18-48 18-18 48-18-48-48-18 48-18z" fill="#ffd44d" stroke="#15130f" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M1120 80l14 36 36 14-36 14-14 36-14-36-36-14 36-14z" fill="#fcf9f1" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M680 110c40-40 80 30 120-6s80 34 120-2" fill="none" stroke="#ff5a2b" stroke-width="12" stroke-linecap="round"/>
+  <rect width="1600" height="520" filter="url(#grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

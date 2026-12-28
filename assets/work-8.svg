@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+  <defs>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1250" fill="#fcf1d8"/>
+  <circle cx="850" cy="150" r="140" fill="#ffb3cf"/>
+  <circle cx="110" cy="1110" r="170" fill="#d9ff4b"/>
+  <path d="M100 170l16 44 44 16-44 16-16 44-16-44-44-16 44-16z" fill="#ff8a4c" stroke="#15130f" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M920 470l12 34 34 12-34 12-12 34-12-34-34-12 34-12z" fill="#ffd44d" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+
+  <!-- 从打字机里长出的纸张 -->
+  <g transform="rotate(-3 500 500)">
+    <rect x="300" y="70" width="400" height="600" rx="14" fill="#fcf9f1" stroke="#15130f" stroke-width="13"/>
+    <!-- 故事板 1 -->
+    <rect x="340" y="150" width="320" height="160" rx="10" fill="#d9ff4b" stroke="#15130f" stroke-width="9"/>
+    <circle cx="560" cy="210" r="40" fill="#ffd44d" stroke="#15130f" stroke-width="8"/>
+    <path d="M340 290l88-64 56 44 50-38 74 58z" fill="#3c5bff" stroke="#15130f" stroke-width="7"/>
+    <circle cx="390" cy="196" r="16" fill="#fcf9f1" stroke="#15130f" stroke-width="7"/>
+    <!-- 故事板 2 -->
+    <rect x="340" y="334" width="320" height="160" rx="10" fill="#ffb3cf" stroke="#15130f" stroke-width="9"/>
+    <circle cx="470" cy="410" r="46" fill="#fbe3c9" stroke="#15130f" stroke-width="8"/>
+    <circle cx="456" cy="404" r="6" fill="#15130f"/><circle cx="486" cy="404" r="6" fill="#15130f"/>
+    <path d="M456 426q14 12 28 0" fill="none" stroke="#15130f" stroke-width="7" stroke-linecap="round"/>
+    <path d="M470 356c0-24 20-40 44-40s44 16 44 40c-18-12-52-12-88 0z" fill="#ff8a4c" stroke="#15130f" stroke-width="8"/>
+    <path d="M566 420l56-28M566 436l44 22" stroke="#15130f" stroke-width="7" stroke-linecap="round"/>
+    <!-- 文字行 -->
+    <g stroke="#15130f" stroke-width="7" stroke-linecap="round" opacity="0.55">
+      <path d="M340 548h260M340 582h220M340 616h240"/>
+    </g>
+    <text x="340" y="126" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#15130f" letter-spacing="1">ONCE UPON A FRAME…</text>
+  </g>
+
+  <!-- 打字机 -->
+  <rect x="230" y="596" width="540" height="86" rx="32" fill="#ffd44d" stroke="#15130f" stroke-width="13"/>
+  <rect x="160" y="650" width="680" height="340" rx="52" fill="#3c5bff" stroke="#15130f" stroke-width="14"/>
+  <rect x="200" y="690" width="600" height="40" rx="20" fill="#15130f"/>
+  <!-- 键帽 -->
+  <g fill="#fcf9f1" stroke="#15130f" stroke-width="9">
+    <circle cx="270" cy="790" r="34"/><circle cx="360" cy="790" r="34"/><circle cx="450" cy="790" r="34"/><circle cx="540" cy="790" r="34"/><circle cx="630" cy="790" r="34"/><circle cx="720" cy="790" r="34"/>
+    <circle cx="315" cy="868" r="34"/><circle cx="405" cy="868" r="34"/><circle cx="495" cy="868" r="34"/><circle cx="585" cy="868" r="34"/><circle cx="675" cy="868" r="34"/>
+  </g>
+  <g fill="#15130f" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="22" text-anchor="middle">
+    <text x="270" y="798">A</text><text x="360" y="798">S</text><text x="450" y="798">D</text><text x="540" y="798">F</text><text x="630" y="798">G</text><text x="720" y="798">H</text>
+    <text x="315" y="876">Z</text><text x="405" y="876">X</text><text x="495" y="876">C</text><text x="585" y="876">V</text><text x="675" y="876">B</text>
+  </g>
+  <rect x="300" y="930" width="400" height="44" rx="22" fill="#fcf9f1" stroke="#15130f" stroke-width="10"/>
+  <rect x="140" y="980" width="720" height="80" rx="34" fill="#15130f"/>
+  <circle cx="200" cy="1020" r="16" fill="#d9ff4b"/>
+  <circle cx="800" cy="1020" r="16" fill="#ff8a4c"/>
+
+  <!-- 从机器两侧长出的“故事藤蔓” -->
+  <g fill="none" stroke="#1f9d6b" stroke-width="15" stroke-linecap="round">
+    <path d="M210 690c-80-120-130-200-120-320"/>
+    <path d="M790 690c80-150 140-230 170-360"/>
+  </g>
+  <g stroke="#15130f" stroke-width="9">
+    <g transform="rotate(-18 90 330)"><rect x="30" y="280" width="120" height="92" rx="8" fill="#ff8a4c"/><circle cx="90" cy="326" r="24" fill="#ffd44d"/></g>
+    <g transform="rotate(16 96 460)"><rect x="36" y="416" width="120" height="92" rx="8" fill="#d9ff4b"/><path d="M52 492l34-38 26 24 26-28z" fill="#fcf9f1"/></g>
+    <g transform="rotate(22 900 300)"><rect x="840" y="250" width="120" height="92" rx="8" fill="#ffb3cf"/><circle cx="900" cy="296" r="26" fill="#fcf9f1"/></g>
+    <g transform="rotate(-14 900 470)"><rect x="840" y="424" width="120" height="92" rx="8" fill="#ffd44d"/><path d="M856 500l32-40 26 24 28-28z" fill="#3c5bff"/></g>
+  </g>
+  <text x="60" y="1200" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="48" fill="#15130f" letter-spacing="-1">STORIES GROW</text>
+  <text x="62" y="1232" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#15130f" letter-spacing="2">ONE FRAME AT A TIME / 故事从一格开始</text>
+  <rect width="1000" height="1250" filter="url(#grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

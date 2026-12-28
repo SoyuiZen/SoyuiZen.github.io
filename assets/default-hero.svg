@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+  <defs>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1250" fill="#f3eee2"/>
+  <circle cx="850" cy="190" r="210" fill="#3c5bff"/>
+  <circle cx="130" cy="1060" r="200" fill="#d9ff4b"/>
+  <!-- 漂浮的画框 -->
+  <g transform="rotate(-8 225 260)">
+    <rect x="95" y="165" width="270" height="200" rx="18" fill="#fcf9f1" stroke="#15130f" stroke-width="11"/>
+    <rect x="118" y="188" width="224" height="154" rx="10" fill="#d9ff4b"/>
+    <circle cx="230" cy="266" r="46" fill="#ff5a2b" stroke="#15130f" stroke-width="9"/>
+    <path d="M118 342l80-56 50 40 44-34 50 50z" fill="#3c5bff" stroke="#15130f" stroke-width="7"/>
+  </g>
+  <path d="M150 470l16 44 44 16-44 16-16 44-16-44-44-16 44-16z" fill="#ffd44d" stroke="#15130f" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M880 560l12 34 34 12-34 12-12 34-12-34-34-12 34-12z" fill="#ffb3cf" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M86 720l10 28 28 10-28 10-10 28-10-28-28-10 28-10z" fill="#ff5a2b" stroke="#15130f" stroke-width="7" stroke-linejoin="round"/>
+  <!-- 角色 -->
+  <g>
+    <path d="M290 1190c20-186 96-268 210-268s190 82 210 268z" fill="#3c5bff" stroke="#15130f" stroke-width="13"/>
+    <rect x="452" y="820" width="96" height="112" rx="38" fill="#f6c9a8" stroke="#15130f" stroke-width="12"/>
+    <path d="M325 560c-15-192 72-302 205-302s216 110 200 302c-10 150-56 170-92 120 22-70 12-130-12-160-70 50-180 50-252 0-24 30-34 90-12 160-36 50-82 30-92-120z" fill="#ff5a2b" stroke="#15130f" stroke-width="13" stroke-linejoin="round"/>
+    <circle cx="525" cy="262" r="82" fill="#ff5a2b" stroke="#15130f" stroke-width="13"/>
+    <path d="M470 250c16-34 86-34 106 0" fill="none" stroke="#15130f" stroke-width="9" stroke-linecap="round"/>
+    <path d="M380 560c0-112 62-192 170-192s170 80 170 192c0 130-72 212-170 212s-170-82-170-212z" fill="#fbe3c9" stroke="#15130f" stroke-width="13"/>
+    <path d="M380 560c15-118 78-192 175-192s160 74 165 192c-36-42-66-62-98-74-32 40-80 62-140 62-44 0-68 0-102 12z" fill="#ff5a2b" stroke="#15130f" stroke-width="13" stroke-linejoin="round"/>
+    <g fill="none" stroke="#15130f" stroke-width="11">
+      <circle cx="452" cy="598" r="47"/>
+      <circle cx="610" cy="598" r="47"/>
+      <path d="M499 596q28-14 64 0"/>
+      <path d="M405 590l-38-12"/>
+      <path d="M657 590l38-12"/>
+    </g>
+    <circle cx="460" cy="602" r="11" fill="#15130f"/>
+    <circle cx="604" cy="602" r="11" fill="#15130f"/>
+    <circle cx="464" cy="598" r="4" fill="#fcf9f1"/>
+    <circle cx="608" cy="598" r="4" fill="#fcf9f1"/>
+    <ellipse cx="412" cy="670" rx="29" ry="15" fill="#ff9db5" opacity="0.78"/>
+    <ellipse cx="642" cy="670" rx="29" ry="15" fill="#ff9db5" opacity="0.78"/>
+    <path d="M498 678q30 32 64 0" fill="none" stroke="#15130f" stroke-width="11" stroke-linecap="round"/>
+    <!-- 手臂 -->
+    <path d="M318 1050c-42-124 0-268 82-310l54 48c-52 72-56 164-28 262z" fill="#3c5bff" stroke="#15130f" stroke-width="13"/>
+    <path d="M798 1050c42-124 0-268-82-310l-54 48c52 72 56 164 28 262z" fill="#3c5bff" stroke="#15130f" stroke-width="13"/>
+    <!-- 数位板 -->
+    <g transform="rotate(-4 520 1150)">
+      <rect x="292" y="1012" width="436" height="252" rx="26" fill="#fcf9f1" stroke="#15130f" stroke-width="13"/>
+      <rect x="322" y="1042" width="376" height="158" rx="12" fill="#15130f"/>
+      <path d="M380 1160c40-104 72-104 104-34s62 72 114-22 72-64 104 12" fill="none" stroke="#d9ff4b" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 26"/>
+      <circle cx="380" cy="1160" r="19" fill="#ffb3cf" stroke="#d9ff4b" stroke-width="5"/>
+      <circle cx="498" cy="1122" r="19" fill="#d9ff4b"/>
+      <circle cx="618" cy="1104" r="19" fill="#ffd44d"/>
+      <path d="M370 1214h290" stroke="#15130f" stroke-width="9" stroke-linecap="round" opacity="0.3"/>
+    </g>
+    <circle cx="352" cy="1042" r="44" fill="#fbe3c9" stroke="#15130f" stroke-width="11"/>
+    <circle cx="662" cy="1052" r="44" fill="#fbe3c9" stroke="#15130f" stroke-width="11"/>
+    <path d="M640 1022l92-72" stroke="#15130f" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="738" cy="944" r="13" fill="#d9ff4b" stroke="#15130f" stroke-width="7"/>
+  </g>
+  <!-- 胶片小装饰 -->
+  <g transform="rotate(18 860 1030)">
+    <rect x="760" y="980" width="210" height="86" rx="10" fill="#15130f"/>
+    <g fill="#f3eee2"><rect x="772" y="990" width="12" height="10" rx="2"/><rect x="772" y="1008" width="12" height="10" rx="2"/><rect x="772" y="1026" width="12" height="10" rx="2"/><rect x="772" y="1044" width="12" height="10" rx="2"/><rect x="946" y="990" width="12" height="10" rx="2"/><rect x="946" y="1008" width="12" height="10" rx="2"/><rect x="946" y="1026" width="12" height="10" rx="2"/><rect x="946" y="1044" width="12" height="10" rx="2"/></g>
+    <rect x="794" y="992" width="140" height="60" rx="4" fill="#ffb3cf"/>
+    <circle cx="864" cy="1022" r="18" fill="#15130f"/>
+  </g>
+  <rect width="1000" height="1250" filter="url(#grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

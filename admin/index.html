@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>管理后台 · 静态站点</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 32px; background: #ffffff; color: #15130f; font-family: "Space Grotesk", "Microsoft YaHei", "PingFang SC", sans-serif; }
+    .card { max-width: 640px; border: 1px solid #15130f; padding: 36px 32px; box-shadow: 8px 8px 0 #15130f; }
+    .kick { font-family: Consolas, monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #7d7566; }
+    h1 { margin: 14px 0 18px; font-size: clamp(26px, 5vw, 40px); font-family: Georgia, "Songti SC", serif; font-weight: 500; letter-spacing: -.02em; }
+    p { margin: 0 0 14px; line-height: 1.85; font-size: 15px; }
+    code { padding: 2px 6px; background: #f3f1ec; border-radius: 2px; font-size: 13px; }
+    a.btn { display: inline-block; margin-top: 16px; padding: 11px 22px; background: #15130f; color: #fff; text-decoration: none; font-size: 14px; }
+    a.btn:hover { background: #33302a; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="kick">Static site · GitHub Pages</div>
+    <h1>这里只有公开页面</h1>
+    <p>现在访问的是发布在 GitHub Pages 上的<strong>静态版本</strong>：页面、文章、作品和搜索都可以正常浏览，但登录、在线编辑文章、上传图片这些需要 Node.js 服务端的功能<strong>不可用</strong>。</p>
+    <p>需要管理后台时，请在本机运行原始站点的 <code>start.cmd</code>，再打开 <code>http://localhost:8787/admin</code>。改动完成后重新生成静态站点并推送即可。</p>
+    <a class="btn" href="/">← 回到首页</a>
+  </main>
+</body>
+</html>

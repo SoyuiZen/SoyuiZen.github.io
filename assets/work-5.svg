@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900">
+  <defs>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="900" fill="#1c1b2b"/>
+  <g fill="#f3eee2">
+    <circle cx="90" cy="90" r="4"/><circle cx="230" cy="150" r="3"/><circle cx="360" cy="70" r="4"/><circle cx="520" cy="130" r="3"/><circle cx="610" cy="60" r="5"/><circle cx="700" cy="180" r="3"/><circle cx="1240" cy="90" r="4"/><circle cx="1330" cy="200" r="3"/><circle cx="1180" cy="620" r="4"/><circle cx="90" cy="400" r="3"/><circle cx="260" cy="330" r="4"/><circle cx="420" cy="420" r="3"/><circle cx="130" cy="600" r="4"/><circle cx="1290" cy="740" r="3"/>
+  </g>
+  <g fill="#ffd44d">
+    <path d="M160 210l9 26 26 9-26 9-9 26-9-26-26-9 26-9z"/>
+    <path d="M600 300l8 22 22 8-22 8-8 22-8-22-22-8 22-8z"/>
+    <path d="M1320 420l9 26 26 9-26 9-9 26-9-26-26-9 26-9z"/>
+  </g>
+  <!-- 大月亮 -->
+  <circle cx="900" cy="330" r="232" fill="#ffd44d" stroke="#f3eee2" stroke-width="13"/>
+  <g fill="#f2c23a">
+    <circle cx="810" cy="250" r="44"/><circle cx="990" cy="210" r="28"/><circle cx="1010" cy="420" r="56"/><circle cx="840" cy="470" r="30"/><circle cx="750" cy="360" r="18"/>
+  </g>
+  <g fill="#fcf9f1" opacity="0.6">
+    <circle cx="796" cy="236" r="10"/><circle cx="996" cy="406" r="14"/><circle cx="826" cy="458" r="8"/>
+  </g>
+  <!-- 兔子和提灯 -->
+  <g>
+    <path d="M988 136c-14-52 8-86 34-84 24 2 34 34 20 78z" fill="#fcf9f1" stroke="#15130f" stroke-width="10"/>
+    <path d="M1052 146c8-52 34-76 56-68 22 8 20 42-4 78z" fill="#fcf9f1" stroke="#15130f" stroke-width="10"/>
+    <ellipse cx="1034" cy="256" rx="62" ry="84" fill="#fcf9f1" stroke="#15130f" stroke-width="11"/>
+    <circle cx="1030" cy="176" r="52" fill="#fcf9f1" stroke="#15130f" stroke-width="11"/>
+    <circle cx="1012" cy="170" r="7" fill="#15130f"/>
+    <circle cx="1048" cy="170" r="7" fill="#15130f"/>
+    <path d="M1020 192q10 10 20 0" fill="none" stroke="#15130f" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="990" cy="192" rx="12" ry="6" fill="#ff9db5" opacity="0.8"/>
+    <circle cx="1098" cy="292" r="22" fill="#fcf9f1" stroke="#15130f" stroke-width="9"/>
+    <!-- 提灯 -->
+    <path d="M1068 300l40 60" stroke="#15130f" stroke-width="8" stroke-linecap="round"/>
+    <rect x="1096" y="356" width="54" height="68" rx="14" fill="#d9ff4b" stroke="#15130f" stroke-width="9"/>
+    <circle cx="1123" cy="388" r="16" fill="#fcf9f1"/>
+    <path d="M1123 346v-14" stroke="#15130f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- 梯子 -->
+  <g stroke="#d9ff4b" stroke-width="11" stroke-linecap="round" fill="none">
+    <path d="M640 780L774 500"/>
+    <path d="M736 806L872 526"/>
+    <path d="M668 716l98 28M702 648l98 28M736 580l98 28M770 512l98 28"/>
+  </g>
+  <!-- 山坡与小镇 -->
+  <path d="M0 760c220-84 430-84 640-20s480 86 760 10v150H0z" fill="#2b2a45" stroke="#15130f" stroke-width="10"/>
+  <path d="M0 830c320-30 620-20 900 14s380 14 500-6v62H0z" fill="#3c5bff" stroke="#15130f" stroke-width="10"/>
+  <!-- 小房子 -->
+  <g>
+    <rect x="150" y="660" width="90" height="100" fill="#f3eee2" stroke="#15130f" stroke-width="9"/>
+    <path d="M138 662l57-54 57 54z" fill="#ff5a2b" stroke="#15130f" stroke-width="9" stroke-linejoin="round"/>
+    <rect x="180" y="700" width="26" height="30" fill="#ffd44d" stroke="#15130f" stroke-width="7"/>
+    <rect x="290" y="690" width="120" height="80" fill="#ffb3cf" stroke="#15130f" stroke-width="9"/>
+    <path d="M276 690l74-52 74 52z" fill="#15130f" stroke="#15130f" stroke-width="9" stroke-linejoin="round"/>
+    <rect x="310" y="712" width="24" height="26" fill="#ffd44d" stroke="#15130f" stroke-width="6"/>
+    <rect x="360" y="712" width="24" height="26" fill="#ffd44d" stroke="#15130f" stroke-width="6"/>
+  </g>
+  <!-- 观测的小人 -->
+  <g transform="translate(120 540)">
+    <circle cx="0" cy="0" r="40" fill="#fbe3c9" stroke="#15130f" stroke-width="10"/>
+    <path d="M-42 0c0-36 16-58 42-58s42 22 42 58c-16-14-26-18-36-8-14 12-30 14-48 8z" fill="#ff8a4c" stroke="#15130f" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M-34 88c6-40 22-52 34-52s28 12 34 52z" fill="#3c5bff" stroke="#15130f" stroke-width="10"/>
+    <circle cx="-12" cy="2" r="5" fill="#15130f"/><circle cx="12" cy="2" r="5" fill="#15130f"/>
+    <!-- 望远镜 -->
+    <path d="M30 58l86-46" stroke="#15130f" stroke-width="20" stroke-linecap="round"/>
+    <path d="M124 4l26-14 16 30-26 14z" fill="#ffd44d" stroke="#15130f" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M40 70l-22 48M40 70l22 48" stroke="#15130f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="70" y="130" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="58" fill="#f3eee2" letter-spacing="-1">NIGHT SHIFT</text>
+  <text x="72" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#d9ff4b" letter-spacing="3">ON THE MOON / 失眠的人请举手</text>
+  <rect width="1400" height="900" filter="url(#grain)" opacity="0.16" style="mix-blend-mode:multiply"/>
+</svg>

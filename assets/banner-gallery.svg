@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520">
+  <defs>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="520" fill="#3c5bff"/>
+  <path d="M0 400c200-80 400-90 640-20s520 100 960-20v160H0z" fill="#d9ff4b"/>
+  <!-- 左侧画框 1 -->
+  <g transform="rotate(-7 300 240)">
+    <rect x="150" y="80" width="280" height="330" rx="14" fill="#fcf9f1" stroke="#15130f" stroke-width="12"/>
+    <rect x="174" y="104" width="232" height="230" rx="6" fill="#ff8a4c" stroke="#15130f" stroke-width="9"/>
+    <circle cx="290" cy="200" r="60" fill="#ffd44d" stroke="#15130f" stroke-width="9"/>
+    <path d="M174 334l70-80 54 48 42-40 66 72z" fill="#15130f"/>
+    <rect x="236" y="348" width="110" height="26" fill="#d9ff4b" stroke="#15130f" stroke-width="6"/>
+  </g>
+  <!-- 中间大画框 -->
+  <g transform="rotate(2 760 250)">
+    <rect x="520" y="40" width="430" height="400" rx="18" fill="#15130f"/>
+    <rect x="548" y="68" width="374" height="344" rx="8" fill="#fcf9f1"/>
+    <rect x="572" y="92" width="326" height="240" rx="6" fill="#7ec8ff" stroke="#15130f" stroke-width="9"/>
+    <circle cx="810" cy="180" r="64" fill="#ffd44d" stroke="#15130f" stroke-width="9"/>
+    <path d="M572 332c60-70 120-70 180 0s110 50 146-10v10H572z" fill="#d9ff4b" stroke="#15130f" stroke-width="8"/>
+    <path d="M660 400h110" stroke="#15130f" stroke-width="9" stroke-linecap="round"/>
+    <path d="M812 370l12 30 30 12-30 12-12 30-12-30-30-12 30-12z" fill="#ff8a4c" stroke="#15130f" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+  <!-- 右侧小画框 -->
+  <g transform="rotate(8 1200 220)">
+    <rect x="1040" y="90" width="250" height="290" rx="14" fill="#fcf9f1" stroke="#15130f" stroke-width="12"/>
+    <rect x="1062" y="112" width="206" height="200" rx="6" fill="#ffb3cf" stroke="#15130f" stroke-width="9"/>
+    <path d="M1110 260c0-80 50-120 110-120s110 40 110 120z" fill="#15130f"/>
+    <circle cx="1090" cy="180" r="18" fill="#d9ff4b" stroke="#15130f" stroke-width="7"/>
+    <rect x="1120" y="322" width="90" height="24" fill="#ffd44d" stroke="#15130f" stroke-width="6"/>
+  </g>
+  <!-- 右上角星花 -->
+  <path d="M1480 120l22 60 60 22-60 22-22 60-22-60-60-22 60-22z" fill="#ffd44d" stroke="#15130f" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M930 400l16 42 42 16-42 16-16 42-16-42-42-16 42-16z" fill="#fcf9f1" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+  <!-- 棋盘格条 -->
+  <g transform="translate(80 410) rotate(-4)">
+    <rect x="0" y="0" width="260" height="44" fill="#fcf9f1" stroke="#15130f" stroke-width="8"/>
+    <g fill="#15130f"><rect x="0" y="0" width="22" height="22"/><rect x="44" y="0" width="22" height="22"/><rect x="88" y="0" width="22" height="22"/><rect x="132" y="0" width="22" height="22"/><rect x="176" y="0" width="22" height="22"/><rect x="220" y="0" width="22" height="22"/><rect x="22" y="22" width="22" height="22"/><rect x="66" y="22" width="22" height="22"/><rect x="110" y="22" width="22" height="22"/><rect x="154" y="22" width="22" height="22"/><rect x="198" y="22" width="22" height="22"/></g>
+  </g>
+  <text x="1380" y="440" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="40" fill="#15130f" transform="rotate(-3 1380 440)">SELECTED</text>
+  <rect width="1600" height="520" filter="url(#grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

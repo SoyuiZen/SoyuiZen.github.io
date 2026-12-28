@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+  <defs>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1250" fill="#fcf1d8"/>
+  <rect x="40" y="40" width="920" height="1170" rx="32" fill="#fcf9f1" stroke="#15130f" stroke-width="13"/>
+  <text x="80" y="132" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="56" fill="#15130f" letter-spacing="-1">CHARACTER SHEET</text>
+  <text x="82" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#776e5f" letter-spacing="2">CAT-EAR GIRL / EXPRESSIONS &amp; COLOR</text>
+  <rect x="760" y="84" width="160" height="52" rx="26" fill="#d9ff4b" stroke="#15130f" stroke-width="8"/>
+  <text x="840" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#15130f">VOL. 02</text>
+  <path d="M80 204h840" stroke="#15130f" stroke-width="9"/>
+
+  <!-- Panel 01 -->
+  <rect x="70" y="236" width="420" height="452" rx="20" fill="#ffd44d" stroke="#15130f" stroke-width="10"/>
+  <rect x="90" y="256" width="106" height="32" rx="16" fill="#fcf9f1" stroke="#15130f" stroke-width="6"/>
+  <text x="143" y="279" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="16" fill="#15130f">01 / HAPPY</text>
+  <g transform="translate(280 486) scale(0.78)">
+    <path d="M-152 -82l-30-144 144 78z" fill="#ff8a4c" stroke="#15130f" stroke-width="13" stroke-linejoin="round"/>
+    <path d="M152 -82l30-144-144 78z" fill="#ff8a4c" stroke="#15130f" stroke-width="13" stroke-linejoin="round"/>
+    <path d="M-150 -74l-18-92 92 50z" fill="#ffb3cf"/>
+    <path d="M150 -74l18-92-92 50z" fill="#ffb3cf"/>
+    <circle r="172" fill="#fbe3c9" stroke="#15130f" stroke-width="13"/>
+    <path d="M-172 -14c0-104 72-176 172-176s172 72 172 176c-48-38-90-48-126-24-42 28-96 28-146 12-30 24-50 24-72 12z" fill="#ff8a4c" stroke="#15130f" stroke-width="13" stroke-linejoin="round"/>
+    <path d="M-84 -14q32-34 64 0M20 -14q32-34 64 0" fill="none" stroke="#15130f" stroke-width="13" stroke-linecap="round"/>
+    <ellipse cx="-112" cy="58" rx="32" ry="16" fill="#ff9db5" opacity="0.82"/>
+    <ellipse cx="112" cy="58" rx="32" ry="16" fill="#ff9db5" opacity="0.82"/>
+    <path d="M-30 62q30 38 60 0" fill="none" stroke="#15130f" stroke-width="13" stroke-linecap="round"/>
+  </g>
+
+  <!-- Panel 02 -->
+  <rect x="510" y="236" width="420" height="452" rx="20" fill="#ffb3cf" stroke="#15130f" stroke-width="10"/>
+  <rect x="530" y="256" width="108" height="32" rx="16" fill="#fcf9f1" stroke="#15130f" stroke-width="6"/>
+  <text x="584" y="279" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="16" fill="#15130f">02 / ANGRY</text>
+  <g transform="translate(720 486) scale(0.78)">
+    <path d="M-152 -82l-30-144 144 78z" fill="#8f5bff" stroke="#15130f" stroke-width="13" stroke-linejoin="round"/>
+    <path d="M152 -82l30-144-144 78z" fill="#8f5bff" stroke="#15130f" stroke-width="13" stroke-linejoin="round"/>
+    <circle r="172" fill="#fbe3c9" stroke="#15130f" stroke-width="13"/>
+    <path d="M-172 -14c0-104 72-176 172-176s172 72 172 176c-48-38-90-48-126-24-42 28-96 28-146 12-30 24-50 24-72 12z" fill="#8f5bff" stroke="#15130f" stroke-width="13" stroke-linejoin="round"/>
+    <path d="M-112 -44l72 30M112 -44l-72 30" fill="none" stroke="#15130f" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="-52" cy="12" r="16" fill="#15130f"/>
+    <circle cx="52" cy="12" r="16" fill="#15130f"/>
+    <circle cx="-46" cy="6" r="5" fill="#fcf9f1"/>
+    <circle cx="58" cy="6" r="5" fill="#fcf9f1"/>
+    <ellipse cx="-114" cy="74" rx="28" ry="14" fill="#ff9db5" opacity="0.8"/>
+    <ellipse cx="114" cy="74" rx="28" ry="14" fill="#ff9db5" opacity="0.8"/>
+    <path d="M-36 86q34-22 68 0" fill="none" stroke="#15130f" stroke-width="13" stroke-linecap="round"/>
+    <path d="M136 -112q26 22 14 52M-136 -112q-26 22-14 52" fill="none" stroke="#15130f" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- Panel 03 -->
+  <rect x="70" y="710" width="420" height="468" rx="20" fill="#d9ff4b" stroke="#15130f" stroke-width="10"/>
+  <rect x="90" y="730" width="128" height="32" rx="16" fill="#fcf9f1" stroke="#15130f" stroke-width="6"/>
+  <text x="154" y="753" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="16" fill="#15130f">03 / FULL BODY</text>
+  <g transform="translate(280 870)">
+    <!-- legs -->
+    <rect x="-34" y="150" width="30" height="110" rx="14" fill="#fbe3c9" stroke="#15130f" stroke-width="10"/>
+    <rect x="8" y="150" width="30" height="110" rx="14" fill="#fbe3c9" stroke="#15130f" stroke-width="10"/>
+    <path d="M-44 254h50v30h-60zM2 254h50v30h-60z" fill="#15130f"/>
+    <!-- dress -->
+    <path d="M-92 170c-12-88 28-158 92-168 64 10 104 80 92 168z" fill="#3c5bff" stroke="#15130f" stroke-width="11"/>
+    <!-- arms -->
+    <path d="M-86 40c-40-14-64-44-70-86l34-8c8 36 24 54 52 66z" fill="#fbe3c9" stroke="#15130f" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M86 40c44-18 66-52 66-98l-36-4c-2 38-16 60-44 74z" fill="#fbe3c9" stroke="#15130f" stroke-width="10" stroke-linejoin="round"/>
+    <!-- head -->
+    <circle cx="0" cy="-70" r="108" fill="#fbe3c9" stroke="#15130f" stroke-width="11"/>
+    <path d="M-110 -84l-24-112 112 60z" fill="#ff8a4c" stroke="#15130f" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M110 -84l24-112-112 60z" fill="#ff8a4c" stroke="#15130f" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M-108 -76c0-78 48-130 108-130s108 52 108 130c-32-26-58-34-80-16-28 20-62 20-94 8-18 16-28 16-42 8z" fill="#ff8a4c" stroke="#15130f" stroke-width="11" stroke-linejoin="round"/>
+    <circle cx="-36" cy="-62" r="10" fill="#15130f"/>
+    <circle cx="36" cy="-62" r="10" fill="#15130f"/>
+    <path d="M-20 -30q20 20 40 0" fill="none" stroke="#15130f" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="-66" cy="-28" rx="18" ry="9" fill="#ff9db5" opacity="0.8"/>
+    <ellipse cx="66" cy="-28" rx="18" ry="9" fill="#ff9db5" opacity="0.8"/>
+    <!-- wave lines -->
+    <path d="M154 -120q26 12 34 40M164 -150q36 18 46 58" fill="none" stroke="#15130f" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- Panel 04 -->
+  <rect x="510" y="710" width="420" height="468" rx="20" fill="#3c5bff" stroke="#15130f" stroke-width="10"/>
+  <rect x="530" y="730" width="126" height="32" rx="16" fill="#fcf9f1" stroke="#15130f" stroke-width="6"/>
+  <text x="593" y="753" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="16" fill="#15130f">04 / PALETTE</text>
+  <g stroke="#15130f" stroke-width="10">
+    <circle cx="610" cy="860" r="60" fill="#fbe3c9"/>
+    <circle cx="750" cy="860" r="60" fill="#ff8a4c"/>
+    <circle cx="890" cy="860" r="60" fill="#8f5bff"/>
+    <circle cx="680" cy="1010" r="60" fill="#d9ff4b"/>
+    <circle cx="820" cy="1010" r="60" fill="#3c5bff" stroke="#fcf9f1"/>
+  </g>
+  <circle cx="610" cy="860" r="60" fill="none" stroke="#15130f" stroke-width="10"/>
+  <path d="M796 1010l40 40M836 1050l44 20" stroke="#15130f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M880 1070l40 8-20 34z" fill="#fbe3c9" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+  <text x="610" y="930" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#fcf9f1">SKIN</text>
+  <text x="750" y="930" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#fcf9f1">HAIR</text>
+  <text x="890" y="930" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#fcf9f1">ACCENT</text>
+  <path d="M560 1120c120-26 260-26 380 0" stroke="#fcf9f1" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 20" fill="none"/>
+
+  <path d="M934 652l14 38 38 14-38 14-14 38-14-38-38-14 38-14z" fill="#fcf9f1" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+  <rect width="1000" height="1250" filter="url(#grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

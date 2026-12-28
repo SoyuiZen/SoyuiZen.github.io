@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+  <defs>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1100" fill="#ffb3cf"/>
+  <circle cx="820" cy="90" r="150" fill="#d9ff4b"/>
+  <!-- 窗户 -->
+  <rect x="70" y="50" width="760" height="620" rx="44" fill="#f3eee2" stroke="#15130f" stroke-width="13"/>
+  <rect x="120" y="100" width="660" height="520" rx="24" fill="#3c5bff" stroke="#15130f" stroke-width="11"/>
+  <circle cx="650" cy="200" r="72" fill="#ffd44d" stroke="#15130f" stroke-width="10"/>
+  <g fill="#fcf9f1" stroke="#15130f" stroke-width="9">
+    <ellipse cx="270" cy="200" rx="100" ry="44"/>
+    <ellipse cx="360" cy="228" rx="74" ry="34"/>
+  </g>
+  <path d="M120 500c80-80 160-80 240 0s160 80 240 0 160-80 240 0v120H120z" fill="#d9ff4b" stroke="#15130f" stroke-width="10"/>
+  <!-- 显示器 -->
+  <rect x="270" y="540" width="420" height="270" rx="24" fill="#15130f"/>
+  <rect x="294" y="564" width="372" height="188" rx="10" fill="#fcf9f1"/>
+  <g stroke="#15130f" stroke-width="6" fill="#d9ff4b">
+    <rect x="316" y="586" width="98" height="68" rx="4"/>
+    <rect x="430" y="586" width="98" height="68" rx="4" fill="#ffb3cf"/>
+    <rect x="544" y="586" width="98" height="68" rx="4" fill="#ffd44d"/>
+    <rect x="316" y="670" width="98" height="68" rx="4" fill="#ff8a4c"/>
+    <rect x="430" y="670" width="98" height="68" rx="4"/>
+    <rect x="544" y="670" width="98" height="68" rx="4" fill="#3c5bff"/>
+  </g>
+  <rect x="432" y="808" width="96" height="44" fill="#15130f"/>
+  <!-- 桌面 -->
+  <rect x="30" y="850" width="840" height="220" rx="26" fill="#ff8a4c" stroke="#15130f" stroke-width="13"/>
+  <rect x="30" y="850" width="840" height="44" fill="#ffd44d" stroke="#15130f" stroke-width="13"/>
+  <!-- 绿植 -->
+  <g>
+    <path d="M800 850c-44-88-12-156 0-212 34 56 48 124 0 212z" fill="#1f9d6b" stroke="#15130f" stroke-width="11"/>
+    <path d="M800 850c-78-32-112-90-134-134 66 6 112 44 134 134z" fill="#1f9d6b" stroke="#15130f" stroke-width="11"/>
+    <path d="M800 850c66-44 96-96 106-156-62 18-96 58-106 156z" fill="#1f9d6b" stroke="#15130f" stroke-width="11"/>
+    <rect x="744" y="808" width="112" height="100" rx="18" fill="#fcf9f1" stroke="#15130f" stroke-width="11"/>
+  </g>
+  <!-- 咖啡杯 -->
+  <g transform="translate(130 742)">
+    <rect x="0" y="28" width="104" height="102" rx="18" fill="#fcf9f1" stroke="#15130f" stroke-width="11"/>
+    <path d="M104 54h30a27 27 0 0 1 0 54h-30" fill="none" stroke="#15130f" stroke-width="11"/>
+    <path d="M30 4c0-16 16-16 16-34M62 4c0-16 16-16 16-34" stroke="#15130f" stroke-width="8" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 速写本 -->
+  <g transform="rotate(-6 250 930)">
+    <rect x="100" y="900" width="270" height="124" rx="12" fill="#fcf9f1" stroke="#15130f" stroke-width="11"/>
+    <path d="M235 900v124" stroke="#15130f" stroke-width="9"/>
+    <circle cx="170" cy="956" r="26" fill="#ff5a2b" stroke="#15130f" stroke-width="7"/>
+    <path d="M270 944h62M270 970h42" stroke="#15130f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- 猫 -->
+  <g>
+    <path d="M430 850c0-88 54-142 130-142s130 54 130 142z" fill="#ffd44d" stroke="#15130f" stroke-width="11"/>
+    <path d="M468 738l-22-76 66 34z" fill="#ffd44d" stroke="#15130f" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M650 738l22-76-66 34z" fill="#ffd44d" stroke="#15130f" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M520 792q14 16 28 0M596 792q14 16 28 0" fill="none" stroke="#15130f" stroke-width="9" stroke-linecap="round"/>
+    <path d="M570 810l-9 12h18z" fill="#15130f"/>
+    <path d="M700 812q34-24 18-68" fill="none" stroke="#15130f" stroke-width="15" stroke-linecap="round"/>
+    <path d="M742 780l20-14M742 780l22 10" stroke="#15130f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- 墙上的小画 -->
+  <g transform="rotate(-5 90 280)">
+    <rect x="24" y="210" width="150" height="150" rx="12" fill="#ff5a2b" stroke="#15130f" stroke-width="10"/>
+    <path d="M60 330l30-44 24 26 22-30 26 48z" fill="#fcf9f1" stroke="#15130f" stroke-width="7"/>
+    <circle cx="112" cy="262" r="20" fill="#ffd44d" stroke="#15130f" stroke-width="7"/>
+  </g>
+  <path d="M840 480l12 34 34 12-34 12-12 34-12-34-34-12 34-12z" fill="#fcf9f1" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+  <rect width="900" height="1100" filter="url(#grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

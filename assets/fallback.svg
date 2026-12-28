@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eae3d3"/>
+  <circle cx="600" cy="360" r="170" fill="#d9ff4b" stroke="#15130f" stroke-width="12"/>
+  <path d="M540 360l42 42 86-96" fill="none" stroke="#15130f" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M600 540v120M520 600h160" stroke="#15130f" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 26"/>
+  <path d="M860 160l16 44 44 16-44 16-16 44-16-44-44-16 44-16z" fill="#ff5a2b" stroke="#15130f" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M300 560l12 32 32 12-32 12-12 32-12-32-32-12 32-12z" fill="#3c5bff" stroke="#15130f" stroke-width="8" stroke-linejoin="round"/>
+  <text x="600" y="730" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="34" fill="#15130f">IMAGE NOT FOUND</text>
+</svg>
